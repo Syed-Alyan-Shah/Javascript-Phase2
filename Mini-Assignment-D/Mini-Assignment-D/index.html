@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!---- <title>javascript Task 43</title>
+</head>
+<body>-->
+    <!----<a href="https://www.google.com" id="mylink">
+            click here </a>-->
+    <!---- <button id="myButton">Click Me</button>
+    <h1>Welcome to Javascript</h1>
+    <p id="myText">This is my old message.</p>
+    <input type="button" value="Click Me"
+onClick="changeMessage();">-->
+
+    <!--TASK MINI (40-45)-->
+    <!--<title>Restaurant Order</title>
+</head>
+<body>
+    <script src="script.js"></script>
+    <h2>Restaurant Menu</h2>
+
+    <p>1. Burger - Rs. 450</p>
+    <p>2. Pizza - Rs. 900</p>
+    <p>3. Biryani - Rs. 350</p>
+    <p>4. Exit</p>
+    <button onclick="orderFood()">Order Food</button>
+    <script src="script.js"></script>
+</body>
+</html>-->
+
+    <!--TASK 46 EVENT: MOUSE -->
+    <!--<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 46</title>
+</head>
+<body>
+
+    <h2>Mouse Events</h2>
+
+    <div id="box">
+        Move Mouse Here
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>-->
+
+    <!--TASK 47 EVENTS:FIELD-->
+    <!--<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 47</title>
+</head>
+<body>
+
+    <h2>Enter Your Name</h2>
+
+    <input type="text" id="name">
+
+    <p id="result">Your name will appear here.</p>
+
+    <script src="script.js"></script>
+
+</body>
+</html>-->
+
+    <!--TASK 48 EVENTS:FIELDS(FOCUS & BLUR)-->
+    <!--<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 48</title>
+</head>
+<body>
+
+    <h2>Email Registration</h2>
+    <label>Enter Email:</label>
+    <input type="text" id="email">
+    <p id="error"></p>
+    <script src="script.js"></script>
+
+</body>
+</html>-->
+
+    <!--TASK-49 READING FIELD VALUES-->
+    <!--<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 49</title>
+</head>
+<body>
+
+    <h2>Email Form</h2>
+
+    <label>Enter Email:</label>
+    <input type="text" id="email">
+
+    <button onclick="checkEmail()">Submit</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>-->
+
+    <!--TASK 50 setting field values-->
+    <!--<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 50</title>
+</head>
+<body>
+
+    <h2>ZIP Code Form</h2>
+
+    <label>Enter ZIP Code:</label>
+    <input type="text" id="zip" onblur="fillCity()">
+
+    <br><br>
+
+    <label>City:</label>
+    <input type="text" id="city">
+
+    <script src="script.js"></script>
+
+</body>
+</html>-->
+
+    <!--MINI ASSIGNMENT-->
+    <!--<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+</head>
+<body>
+
+    <h2>Registration Form</h2>
+
+    <form onsubmit="showSummary(event)" onreset="clearForm()">
+
+        <label>User Name:</label><br>
+        <input type="text" id="userName"
+        onfocus="fieldFocus(this)"
+        onblur="fieldBlur(this)"
+        oninput="showName()">
+        <p id="namePreview">Your name will appear here</p>
+
+        <br>
+
+        <label>Email:</label><br>
+        <input type="email" id="email"
+        onfocus="fieldFocus(this)"
+        onblur="fieldBlur(this)">
+
+        <br><br>
+
+        <label>Password:</label><br>
+        <input type="password" id="password"
+        onfocus="fieldFocus(this)"
+        onblur="fieldBlur(this)">
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+    <h3>Registration Summary</h3>
+    <p id="summary"></p>
+
+    <script src="script.js"></script>
+
+</body>
+</html>-->
+
+    <!--TASK 51 (READING AND SETTING PARAGRAPH TEXT:)-->
+    <!--<p id="para">Hello World</p>
+
+<button onclick="changeText()">Change Text</button>
+
+<script src="script.js"></script>-->
+
+    <!--(reading and setting paragraph text)-->
+    <!--<p>First Paragraph</p>
+<p id="para">Second Paragraph</p>
+<p>Third Paragraph</p>
+
+<button onclick="changeText()">Change Text</button>
+
+<script src="script.js"></script>-->
+
+    <!--TASK 53(THE DOM)-->
+    <!--<h2 id="heading">Hello JavaScript</h2>
+
+<p>First Paragraph</p>
+<p>Second Paragraph</p>
+
+<button onclick="showData()">Show Data</button>
+
+<script src="script.js"></script>-->
+
+    <!--TASK 54 (FINDING CHILDREN)-->
+    <!--<div id="parent">
+    <p>First Child</p>
+    <p>Second Child</p>
+</div>
+
+<button onclick="showChildren()">Show Children</button>
+
+<script src="script.js"></script>-->
+
+    <!--TASK 55 (FINDING CHILDREN)-->
+    <!--<ul>
+    <li>Apple</li>
+    <li id="item">Banana</li>
+    <li>Mango</li>
+</ul>
+
+<button onclick="showSiblings()">Show Siblings</button>
+
+<script src="script.js"></script>-->
+
+    <!--MINI ASSIGNMENT (51-55)-->
+    <!--<!DOCTYPE html>
+<html>
+<head>
+    <title>Dynamic FAQ</title>
+</head>
+<body>
+
+    <h1>Frequently Asked Questions</h1>
+
+    <div class="faq">
+
+        <div class="faq-item">
+            <h3 class="question">What is JavaScript?</h3>
+            <p class="answer" style="display:none;">
+                JavaScript is a programming language.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3 class="question">What is HTML?</h3>
+            <p class="answer" style="display:none;">
+                HTML is used to create web pages.
+            </p>
+        </div>
+
+        <div class="faq-item">
+            <h3 class="question">What is CSS?</h3>
+            <p class="answer" style="display:none;">
+                CSS is used to style web pages.
+            </p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>-->
+
+    <!--TASK 56 (FINDING CHILDREN)-->
+    <!--<!DOCTYPE html>
+<html>
+<head>
+    <title>Finding Parents</title>
+</head>
+<body>
+
+    <div id="grandparent">
+
+        <section id="parent">
+
+            <p id="child">
+                Hello JavaScript!
+            </p>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>-->
+
+    <!--TASK 57 (FINDING PARENTS)-->
+    <!--<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Card</title>
+</head>
+<body>
+
+    <h1>My Product</h1>
+
+    <div class="product-card">
+
+        <img src="product.jpg" width="150">
+
+        <h2 class="title">Wireless Headphones</h2>
+
+        <p class="price">Price: Rs. 2500</p>
+
+        <button id="showBtn">Show Product Details</button>
+
+    </div>
+
+    <h3 id="result"></h3>
+
+    <script src="script.js"></script>
+
+</body>
+</html>-->
+
+    <!--TASK 58 (FINDING CHILDREN)-->
+    <!--<!DOCTYPE html>
+<html>
+<head>
+    <title>Finding Children</title>
+</head>
+<body>
+
+    <h1>My Shopping List</h1>
+
+    <ul id="myList">
+        <li>Apple</li>
+        <li>Banana</li>
+        <li>Mango</li>
+        <li>Orange</li>
+    </ul>
+
+    <script src="script.js"></script>
+
+</body>
+</html>-->
+
+    <!--TASK 59()-->
+    <!--<!DOCTYPE html>
+<html>
+<head>
+    <title>Finding Siblings</title>
+
+    <style>
+        ul {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+
+        li {
+            padding: 12px;
+            background-color: lightgray;
+            cursor: pointer;
+        }
+
+        .active {
+            background-color: blue;
+            color: white;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h1>Navigation Menu</h1>
+
+    <ul id="menu">
+
+        <li>Home</li>
+        <li>About</li>
+        <li>Services</li>
+        <li>Contact</li>
+
+    </ul>
+
+    <script src="script.js"></script>
+
+</body>
+</html>-->
+
+    <!--TASK 60 SUMMARY-PRACTICE-->
+
+    <!--<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM Summary Practice</title>
+</head>
+<body>
+
+    <h1>DOM Manipulation Practice</h1>
+
+    <div id="parent">
+
+        <h2 id="title">My Website</h2>
+
+        <p id="description">
+            Welcome to JavaScript DOM Practice.
+        </p>
+
+        <button id="updateBtn">
+            Update Content
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>-->
+
+    <!--MINI ASSIGNMENT (56-60)-->
+    <!--<!DOCTYPE html>
+<html>
+<head>
+    <title>Dynamic Product Listing</title>
+</head>
+<body>
+
+    <h1>My Online Store</h1>
+
+    <h2>Available Products</h2>
+
+    <div id="products">
+
+        <div class="product-card">
+
+            <h3 class="name">Wireless Headphones</h3>
+
+            <p class="price">Rs. 2500</p>
+
+            <button class="addBtn">Add to Cart</button>
+
+        </div>
+
+        <br>
+        
+        <div class="product-card">
+
+            <h3 class="name">Smart Watch</h3>
+
+            <p class="price">Rs. 4000</p>
+
+            <button class="addBtn">Add to Cart</button>
+
+        </div>
+
+        <br>
+        <div class="product-card">
+
+            <h3 class="name">Bluetooth Speaker</h3>
+
+            <p class="price">Rs. 1800</p>
+
+            <button class="addBtn">Add to Cart</button>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <h2>Cart Summary</h2>
+
+    <ul id="cartList">
+    </ul>
+
+    <h3 id="total">Total: Rs. 0</h3>
+
+    <script src="script.js"></script>
+
+</body>
+</html>-->
+
+    <!--MINI ASSIGNMENT 56-60-->
+    <!doctype html>
+    <html>
+      <head>
+        <title>Dynamic Product Listing</title>
+      </head>
+      <body>
+        <h1>My Online Store</h1>
+
+        <h2>Available Products</h2>
+
+        <div id="products">
+          <!-- Product 1 -->
+          <div class="product-card">
+            <h3 class="name">Wireless Headphones</h3>
+
+            <p class="price">Rs. 2500</p>
+
+            <button class="addBtn">Add to Cart</button>
+          </div>
+
+          <br />
+
+          <!-- Product 2 -->
+          <div class="product-card">
+            <h3 class="name">Smart Watch</h3>
+
+            <p class="price">Rs. 4000</p>
+
+            <button class="addBtn">Add to Cart</button>
+          </div>
+
+          <br />
+
+          <!-- Product 3 -->
+          <div class="product-card">
+            <h3 class="name">Bluetooth Speaker</h3>
+
+            <p class="price">Rs. 1800</p>
+
+            <button class="addBtn">Add to Cart</button>
+          </div>
+        </div>
+
+        <hr />
+
+        <h2>Cart Summary</h2>
+
+        <ul id="cartList"></ul>
+
+        <h3 id="total">Total: Rs. 0</h3>
+
+        <script src="script.js"></script>
+      </body>
+    </html>
+  </head>
+</html>
